@@ -3,7 +3,7 @@
 A lightweight GNOME Shell extension that monitors active user-owned and runtime listening TCP ports directly from the GNOME panel—with live CPU/RAM usage pills, hover tooltips, and quick actions to open, copy, or stop local services.
 
 - **UUID:** `active-ports@unsafezero`
-- **Supported GNOME Shell:** 48 (tested)
+- **Supported GNOME Shell:** 48, 49, 50
 - **Author:** [priyanxhu.online](https://www.priyanxhu.online/)
 
 ## Features
@@ -24,7 +24,7 @@ A lightweight GNOME Shell extension that monitors active user-owned and runtime 
 
 ## Requirements
 
-- GNOME Shell 48
+- GNOME Shell 48, 49, 50
 - `ss` (`iproute2`)
 - `glib-compile-schemas` and `gnome-extensions` (for building/installing from source)
 

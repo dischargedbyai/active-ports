@@ -1,0 +1,10 @@
+{
+  "uuid": "active-ports@unsafezero",
+  "name": "Active Ports",
+  "description": "Monitor active user-owned and runtime listening TCP ports in the GNOME panel with live CPU/memory usage pills, hover tooltips, and quick actions to open URLs, copy URLs to the clipboard, or stop processes.",
+  "url": "https://github.com/dischargedbyai/active-ports",
+  "shell-version": [
+    "48"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.active-ports"
+}

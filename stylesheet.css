@@ -1,0 +1,126 @@
+/* Active Ports — inherits GNOME Shell system theme colors and typography.
+ * Only layout, spacing, and neutral alpha accents are defined here. */
+
+.active-ports-box {
+    spacing: 5px;
+    padding: 0 2px;
+}
+
+.active-ports-count {
+    font-size: 0.85em;
+    font-weight: bold;
+    padding: 1px 6px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.22);
+}
+
+.active-ports-count-empty {
+    opacity: 0.55;
+    background-color: transparent;
+    padding: 1px 2px;
+}
+
+.active-ports-header {
+    font-weight: bold;
+}
+
+.active-ports-header-actions {
+    spacing: 4px;
+}
+
+.active-ports-row {
+    spacing: 10px;
+    min-width: 280px;
+}
+
+.active-ports-info {
+    spacing: 2px;
+}
+
+.active-ports-title-row {
+    spacing: 8px;
+}
+
+.active-ports-badge {
+    font-family: monospace;
+    font-weight: bold;
+    padding: 1px 6px;
+    border-radius: 6px;
+    background-color: rgba(128, 128, 128, 0.18);
+}
+
+.active-ports-process {
+    font-weight: 600;
+}
+
+.active-ports-meta-row {
+    spacing: 6px;
+}
+
+.active-ports-meta {
+    font-size: 0.82em;
+    opacity: 0.7;
+}
+
+.active-ports-pill {
+    font-family: monospace;
+    font-size: 0.76em;
+    font-weight: bold;
+    padding: 1px 6px;
+    border-radius: 99px;
+}
+
+.active-ports-cpu-low {
+    background-color: rgba(46, 194, 126, 0.22);
+    color: #2ec27e;
+}
+
+.active-ports-cpu-med {
+    background-color: rgba(245, 194, 17, 0.22);
+    color: #f5c211;
+}
+
+.active-ports-cpu-high {
+    background-color: rgba(224, 27, 36, 0.24);
+    color: #ff6b6b;
+}
+
+.active-ports-ram-low {
+    background-color: rgba(53, 132, 228, 0.22);
+    color: #62a0ea;
+}
+
+.active-ports-ram-med {
+    background-color: rgba(192, 97, 203, 0.22);
+    color: #dc8add;
+}
+
+.active-ports-ram-high {
+    background-color: rgba(224, 27, 36, 0.24);
+    color: #ff6b6b;
+}
+
+.active-ports-actions {
+    spacing: 4px;
+}
+
+.active-ports-action-btn {
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.active-ports-action-btn:hover {
+    background-color: rgba(128, 128, 128, 0.22);
+}
+
+.active-ports-empty {
+    opacity: 0.65;
+    padding: 6px 0;
+}
+
+.active-ports-tooltip {
+    font-size: 0.82em;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 6px;
+}

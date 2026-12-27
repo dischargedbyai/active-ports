@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.active-ports" path="/org/gnome/shell/extensions/active-ports/">
+    <key name="indicator-box" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'right'</default>
+      <summary>Panel box placement</summary>
+      <description>Which section of the GNOME panel to place the Active Ports indicator in.</description>
+    </key>
+
+    <key name="port-poll-interval" type="i">
+      <range min="1" max="30"/>
+      <default>3</default>
+      <summary>Port poll interval</summary>
+      <description>Interval in seconds between active port scans.</description>
+    </key>
+
+    <key name="port-hide-when-empty" type="b">
+      <default>false</default>
+      <summary>Hide port indicator when no ports are active</summary>
+      <description>Hide the port indicator from the panel when no user-owned listening TCP ports are detected.</description>
+    </key>
+
+    <key name="port-ignored-processes" type="as">
+      <default>['gvfsd', 'ibus-daemon', 'xdg-desktop-portal', 'gnome-shell', 'pipewire', 'wireplumber', 'pulseaudio', 'ssh-agent']</default>
+      <summary>Ignored process names</summary>
+      <description>Process names to exclude from the active ports list.</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,6 +1,6 @@
 # Active Ports
 
-A lightweight GNOME Shell extension that monitors active user-owned and runtime listening TCP ports directly from the GNOME panel—with live CPU/RAM usage pills, hover tooltips, and quick actions to open, copy, or stop local services.
+A lightweight GNOME Shell extension that monitors active user-owned and runtime listening TCP ports directly from the GNOME panel—with live CPU/RAM usage pills, hover tooltips, and quick actions to open or stop local services.
 
 - **UUID:** `active-ports@unsafezero`
 - **Supported GNOME Shell:** 48, 49, 50
@@ -12,7 +12,6 @@ A lightweight GNOME Shell extension that monitors active user-owned and runtime 
 - **Live CPU & RAM Pills:** Displays color-coded CPU percentage and resident memory (RSS) pills for each process while the dropdown is open, updating in place every 2 seconds.
 - **Quick Actions:**
   - Open `http://localhost:<port>` in your default browser
-  - Copy the URL to your clipboard
   - Stop the process (`SIGTERM`)
   - Refresh ports or jump straight into Settings from the header
 - **Hover Tooltips:** Contextual tooltips on all buttons and on the CPU/RAM pills.

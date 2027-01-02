@@ -21,7 +21,6 @@ class PortIndicator extends PanelMenu.Button {
         this._extension = extension;
         this._settings = settings;
         this._tooltip = new TooltipController();
-        this._feedbackTimers = new Set();
         this._latestPorts = [];
         this._rowMetaEntries = [];
         this._lastStats = new Map();
@@ -382,28 +381,6 @@ class PortIndicator extends PanelMenu.Button {
         });
         this._tooltip.attach(openBtn, `Open ${entry.url} in browser`);
 
-        const copyIcon = new St.Icon({
-            icon_name: 'edit-copy-symbolic',
-            icon_size: 15,
-        });
-        const copyBtn = new St.Button({
-            style_class: 'active-ports-action-btn',
-            accessible_name: `Copy ${entry.url}`,
-            child: copyIcon,
-        });
-        copyBtn.connect('clicked', () => {
-            St.Clipboard.get_default().set_text(St.ClipboardType.CLIPBOARD, entry.url);
-            copyIcon.icon_name = 'object-select-symbolic';
-            const timerId = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 1000, () => {
-                this._feedbackTimers.delete(timerId);
-                if (copyIcon && !copyIcon.is_finalized?.())
-                    copyIcon.icon_name = 'edit-copy-symbolic';
-                return GLib.SOURCE_REMOVE;
-            });
-            this._feedbackTimers.add(timerId);
-        });
-        this._tooltip.attach(copyBtn, `Copy ${entry.url}`);
-
         const stopBtn = new St.Button({
             style_class: 'active-ports-action-btn',
             accessible_name: `Stop ${entry.process} (PID ${entry.pid})`,
@@ -418,7 +395,6 @@ class PortIndicator extends PanelMenu.Button {
         this._tooltip.attach(stopBtn, `Stop ${entry.process} (PID ${entry.pid})`);
 
         actionsBox.add_child(openBtn);
-        actionsBox.add_child(copyBtn);
         actionsBox.add_child(stopBtn);
 
         row.add_child(infoBox);
@@ -435,10 +411,6 @@ class PortIndicator extends PanelMenu.Button {
             this._tooltip.destroy();
             this._tooltip = null;
         }
-
-        for (const timerId of this._feedbackTimers)
-            GLib.Source.remove(timerId);
-        this._feedbackTimers.clear();
 
         if (this._menuOpenSignalId) {
             this.menu.disconnect(this._menuOpenSignalId);
